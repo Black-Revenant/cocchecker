@@ -2,7 +2,7 @@
 
 Various assets for supercell's game "Clash of Clans"
 
-## Optimization
+## Optimization hhh
 
 Not all assets are compressed, thus if you want to have the images in minimum size then you should try compressing them.
 
